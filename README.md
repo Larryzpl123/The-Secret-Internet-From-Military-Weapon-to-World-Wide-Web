@@ -2,7 +2,6 @@
 ———————————————————————————————————————————————————————————— <br/>
 [Timeline - The Secret Internet: From Military Weapon to World Wide Web](https://larryzpl123.github.io/The-Secret-Internet-From-Military-Weapon-to-World-Wide-Web/)<br/>
 ———————————————————————————————————————————————————————————— <br/>
-———————————————————————————————————————————————————————————— <br/>
 [Padlet Version (Embed in Github Site Version) #not maintained anymore](https://larryzpl123.github.io/The-Secret-Internet-From-Military-Weapon-to-World-Wide-Web/index-embedded.html)<br/>
 ———————————————————————————————————————————————————————————— <br/>
 # The Secret Internet: From Military Weapon to World Wide Web
